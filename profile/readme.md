@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Nodrium OS Logo" width="180">
+  <img src="assets/NodLogo.png" alt="Nodrium OS Logo" width="180">
 
   # Nodrium Operating System
 
