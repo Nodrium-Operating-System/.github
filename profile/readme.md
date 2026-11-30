@@ -11,4 +11,5 @@ Merhaba! **Nodrium Operating System** resmi GitHub deposuna hoş geldiniz. Bu de
 #### Destek ve Topluluk
 
 Kurulum rehberleri, güncellemeler ve teknik destek için resmi YouTube kanalımızı ziyaret edebilirsiniz: **@QLoLwTR1**
-youtube.com/@QLoLwTR1
+[YouTube Kanalım](https://youtube.com/@QLoLwTR1)
+
