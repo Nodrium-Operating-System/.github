@@ -1,9 +1,8 @@
 <div align="center">
   <img src="./Nodlogo.png" alt="Nodrium OS Logo 1" width="120"> &nbsp;
-  <img src="./logo" alt="Nodrium OS Logo 2" width="120"> &nbsp;
-  <img src="./logo" alt="Nodrium OS Logo 3" width="120"> &nbsp;
-  <img src="./logo" alt="Nodrium OS Logo 4" width="120"> &nbsp;
-  <img src="./logo" alt="Nodrium OS Logo 5" width="120">
+  <img src="./NodlogoC.png" alt="Nodrium OS Logo 3" width="120"> &nbsp;
+  <img src="./NodlogoD.png" alt="Nodrium OS Logo 4" width="120"> &nbsp;
+  <img src="./NodlogoGOLD.png" alt="Nodrium OS Logo 5" width="120">
 
   # Nodrium Operating System
 
@@ -29,4 +28,4 @@ Merhaba! **Nodrium Operating System** resmi GitHub deposuna hoş geldiniz. Bu de
 
 Kurulum rehberleri, güncellemeler ve teknik destek için resmi YouTube kanalımızı ziyaret edebilirsiniz:
 
-<a href="https://youtube.com"><kbd>YOUTUBE: @QLoLwTR1</kbd></a>
+<a href="https://youtube.com/@QLoLwTR1"><kbd>YOUTUBE: @QLoLwTR1</kbd></a>
