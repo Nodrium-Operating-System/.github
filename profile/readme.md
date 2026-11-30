@@ -1,16 +1,28 @@
-#### Nodrium Operating System
+<div align="center">
+  <img src="assets/logo.png" alt="Nodrium OS Logo" width="180">
 
-Merhaba! **Nodrium Operating System** resmi GitHub deposuna hoş geldiniz. Bu depoda, işletim sisteminin çekirdek bileşenlerine ve yerleşik uygulamaların kaynak kodlarına ulaşabilirsiniz. 
+  # Nodrium Operating System
 
-**Arch Linux** tabanı üzerine inşa edilen ve **KDE** masaüstü ortamını kullanan **Nodrium OS;** 
+  <kbd>TABAN: ARCH LINUX</kbd> &nbsp; <kbd>MASAÜSTÜ: KDE PLASMA</kbd> &nbsp; <kbd>DURUM: GÜNCEL VE HIZLI</kbd>
+</div>
 
-* **Güncel:** Modern teknolojiler ve en son paketlerle sürekli geliştirilir.
-* **Hızlı:** Düşük kaynak tüketimi ile yüksek performans sunar.
-* **Basit:** Karmaşıklıktan uzak, sade ve kullanıcı dostu bir deneyim sağlar.
+---
 
-#### Destek ve Topluluk
+Merhaba! **Nodrium Operating System** resmi GitHub deposuna hoş geldiniz. Bu depoda, işletim sisteminin çekirdek bileşenlerine ve yerleşik uygulamaların kaynak kodlarına ulaşabilirsiniz.
 
-Kurulum rehberleri, güncellemeler ve teknik destek için resmi YouTube kanalımızı ziyaret edebilirsiniz: **@QLoLwTR1**
+### Neden Nodrium OS?
 
-[YouTube Kanalım](https://youtube.com/@QLoLwTR1)
+> [!NOTE]
+> **Güncel:** Modern teknolojiler ve en son paketlerle sürekli geliştirilir.
 
+> [!TIP]
+> **Hızlı:** Düşük kaynak tüketimi ile yüksek performans sunar.
+
+> [!IMPORTANT]
+> **Basit:** Karmaşıklıktan uzak, sade ve kullanıcı dostu bir deneyim sağlar.
+
+### Destek ve Topluluk
+
+Kurulum rehberleri, güncellemeler ve teknik destek için resmi YouTube kanalımızı ziyaret edebilirsiniz:
+
+<a href="https://youtube.com/@QLoLwTR1"><kbd>YOUTUBE: @QLoLwTR1</kbd></a>
