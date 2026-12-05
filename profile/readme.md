@@ -6,26 +6,29 @@
 
   # Nodrium Operating System
 
-  <kbd>TABAN: ARCH LINUX</kbd> &nbsp; <kbd>MASAÜSTÜ: KDE PLASMA</kbd> &nbsp; <kbd>DURUM: GÜNCEL VE HIZLI</kbd>
+  <kbd>TABAN: ARCH LINUX</kbd> &nbsp; <kbd>MASAÜSTÜ: KDE PLASMA</kbd> &nbsp; <kbd>DURUM: SONLANDIRILDI (ARŞİV)</kbd>
 </div>
 
 ---
 
-Merhaba! **Nodrium Operating System** resmi GitHub deposuna hoş geldiniz. Bu depoda, işletim sisteminin çekirdek bileşenlerine ve yerleşik uygulamaların kaynak kodlarına ulaşabilirsiniz.
+> [!WARNING]
+> **Proje Sonlandırıldı:** Nodrium Operating System geliştirme süreci durdurulmuştur. Bu depo yalnızca kaynak kodları arşivlemek amacıyla açık tutulmaktadır; güncellenmeyecek ve **Pull Request kabul edilmeyecektir.**
 
-### Neden Nodrium OS?
+**Nodrium Operating System** arşiv deposuna hoş geldiniz. Bu depoda, projenin son geliştirme aşamasına ait çekirdek bileşenlerine, sistem yapılandırmalarına ve yerleşik uygulamaların kaynak kodlarına ulaşabilirsiniz.
+
+### Nodrium OS Neydi?
 
 > [!NOTE]
-> **Güncel(di):** Modern teknolojiler ve en son paketlerle sürekli geliştirilir.
+> **Günceldi:** Modern teknolojiler, ALHP depoları ve güncel paketlerle performans odaklı olarak geliştiriliyordu.
 
 > [!TIP]
-> **Hızlı:** Düşük kaynak tüketimi ile yüksek performans sunar.
+> **Hızlıydı:** Donanım seviyesine uygun çekirdek seçimi ve düşük kaynak tüketimi ile yüksek performans hedefliyordu.
 
 > [!IMPORTANT]
-> **Basit:** Karmaşıklıktan uzak, sade ve kullanıcı dostu bir deneyim sağlar.
+> **Basitti:** Karmaşıklıktan uzak, sade ve kullanıcı dostu bir KDE Plasma deneyimi sunuyordu.
 
-### Destek ve Topluluk
+### Geliştirici ve Arşiv
 
-Kurulum rehberleri, güncellemeler ve teknik destek için resmi YouTube kanalımızı ziyaret edebilirsiniz:
+Proje sürecine ait eski videolar ve içerikler için YouTube kanalına göz atabilirsiniz:
 
 <a href="https://youtube.com/@QLoLwTR1"><kbd>YOUTUBE: @QLoLwTR1</kbd></a>
