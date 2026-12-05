@@ -16,7 +16,7 @@ Merhaba! **Nodrium Operating System** resmi GitHub deposuna hoş geldiniz. Bu de
 ### Neden Nodrium OS?
 
 > [!NOTE]
-> **Güncel:** Modern teknolojiler ve en son paketlerle sürekli geliştirilir.
+> **Güncel(di):** Modern teknolojiler ve en son paketlerle sürekli geliştirilir.
 
 > [!TIP]
 > **Hızlı:** Düşük kaynak tüketimi ile yüksek performans sunar.
